@@ -1,0 +1,9 @@
+https://docs.microsoft.com/en-us/azure/AKS/Kubernetes-walkthrough-portal
+https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-portal
+https://learn.microsoft.com/en-us/azure/AKS/cluster-container-registry-integration?tabs=azure-cli#configure-acr-integration-for-existing-aks-clusters
+https://GitHub.com/Azure/aks-create-action
+https://docs.microsoft.com/en-us/azure/developer/GitHub/connect-from-azure?tabs=azure-cli%2Clinux
+https://GitHub.com/Azure/login#configure-a-service-principal-with-a-federated-credential-to-use-oidc-based-authentication
+https://docs.microsoft.com/Azure/k8s-bake
+https://GitHub.com/Azure/actions-workflows-samples
+https://GitHub.com/Azure/login
