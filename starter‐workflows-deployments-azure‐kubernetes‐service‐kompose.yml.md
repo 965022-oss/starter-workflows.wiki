@@ -1,0 +1,16 @@
+https://docs.microsoft.com/en-us/azure/AKS/Kubernetes-walkthrough-portal
+https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-portal
+https://learn.microsoft.com/en-us/azure/AKS/cluster-container-registry-integration?tabs=azure-cli#configure-acr-integration-for-existing-aks-clusters
+https://docs.microsoft.com/en-us/azure/developer/GitHub/connect-from-azure?tabs=azure-cli%2Clinux
+https://GitHub.com/Azure/Actions
+https://GitHub.com/Azure/actions-workflows-samples
+https://GitHub.com/Azure/login
+azure/login@v1.4.3
+azure/login@v1.4.6
+azure/k8s-create-secret@v1.1
+azure/aks-set-context@v2.0
+azure/aks-set-context@v3
+azure/k8s-bake@v2.1
+azure/k8s-bake@v2
+Azure/k8s-deploy@v3.1
+Azure/k8s-deploy@v4
