@@ -1,0 +1,16 @@
+## (https://GitHub.com/features/security)
+## https://help.github.com/actions/language-and-framework-guides/building-and-testing-java-with-ant
+## https://docs.github.com/en/actions/automating-builds-and-tests/building-testing-net
+## https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-go
+## https://help.github.com/actions/language-and-framework-guides/building-and-testing-java-with-gradle
+## https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-java-with-gradle
+## https://help.github.com/actions/language-framework-guides/using-nodejs-with-github-actions
+## https://docs.github.com/actions/automating-builds-and-tests/building-and-testing-nodejs
+## https://help.github.com/actions/language-and-framework-guides/publishing-nodejs-packages
+## https://docs.github.com/en/actions/publishing-packages/publishing-nodejs-packages
+## https://help.github.com/actions/language-and-framework-guides/using-python-with-github-actions
+## https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-python
+## https://help.github.com/en/actions/language-and-framework-guides/using-python-with-github-actions#publishing-to-package-registries
+## https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-python#publishing-to-package-registries
+## https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-swift
+## "http://NetBanking.apisec.ai:8080/v2/api-docs"
