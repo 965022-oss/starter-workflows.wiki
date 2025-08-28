@@ -1,2 +1,3 @@
 ## https://GitHub.com/Anchore/syft
 ## Merge branch 'main' into jorgectf/yaml-check
+## Remove extra whitespaces
