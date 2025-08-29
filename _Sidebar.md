@@ -3,3 +3,4 @@
 ## Remove extra whitespaces
 ## Merge branch 'main' into main
 ## Update apisec-scan.yml
+## Merge branch 'main' into master
