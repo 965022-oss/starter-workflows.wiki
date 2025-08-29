@@ -2,3 +2,4 @@
 ## Merge branch 'main' into jorgectf/yaml-check
 ## Remove extra whitespaces
 ## Merge branch 'main' into main
+## Update apisec-scan.yml
