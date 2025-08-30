@@ -5,3 +5,4 @@
 ## Update apisec-scan.yml
 ## Merge branch 'main' into master
 ## add actions: read to any job using Upload-Sarif
+## Merge branch 'main' into master
