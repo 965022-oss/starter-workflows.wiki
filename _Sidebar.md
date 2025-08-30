@@ -6,3 +6,4 @@
 ## Merge branch 'main' into master
 ## add actions: read to any job using Upload-Sarif
 ## Merge branch 'main' into master
+## update to v2
