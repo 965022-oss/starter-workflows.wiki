@@ -1,4 +1,4 @@
-## ## https://GitHub.com/Anchore/syft
+# ## ## https://GitHub.com/Anchore/syft
 ## Merge branch 'main' into jorgectf/yaml-check
 ## Remove extra whitespaces
 ## Merge branch 'main' into main
@@ -13,4 +13,5 @@
 ## feat: add Google cloud run starter workflows (actions#1392)
 ## google: update workflows and instructions (actions#1392)
 ## Add Octopus Deploy release and deploy workflow (actions#2651)
-## Adding category in the template property file (actions#1092) 
+## Adding category in the template property file (actions#1092)
+## https://GitHub.com/Azure/functions-action 
