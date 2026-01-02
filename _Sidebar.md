@@ -4,7 +4,7 @@
 ## Merge branch 'main' into main
 ## Update apisec-scan.yml
 ## Merge branch 'main' into master
-## add actions: read to any job using Upload-Sarif
+## add actions: read to any job us## ## ing Upload-Sarif
 ## Merge branch 'main' into master
 ## update to v2
 ## added underscore (_) in the name for fix yml errors caused by the empty spaces in the name
@@ -21,3 +21,4 @@
 ## enable codeql
 ## updates (#229)
 ## update storage sdk to latest (#188)
+## adding appservice-rest (#183)
