@@ -17,3 +17,4 @@
 ## https://GitHub.com/Azure/functions-action 
 ## updated azure-actions-appservice-rest to 1.3.19 (#272)
 ## Remove deprecated tests and add dotnet 8 test
+## Add official build yml and public build yml (#242)
