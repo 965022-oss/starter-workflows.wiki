@@ -22,3 +22,4 @@
 ## updates (#229)
 ## update storage sdk to latest (#188)
 ## adding appservice-rest (#183)
+## Add CodeQL workflow
