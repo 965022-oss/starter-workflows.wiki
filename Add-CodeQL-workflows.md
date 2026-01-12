@@ -1,0 +1,1 @@
+# https://docs.github.com/en/GitHub/finding-security-vulnerabilities-and-errors-in-your-code/configuring-code-scanning#overriding-automatic-language-detection
