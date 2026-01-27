@@ -15,7 +15,7 @@
 ## Add Octopus Deploy release and deploy workflow (actions#2651)
 ## Adding category in the template property file (actions#1092)
 ## https://GitHub.com/Azure/functions-action 
-## updated azure-actions-appservice-rest to 1.3.19 (#272)
+## updated azure-actions-appservice-rest to 1.3.19 (#272)## 
 ## Remove deprecated tests and add dotnet 8 test
 ## Add official build yml and public build yml (#242)
 ## enable codeql
@@ -23,3 +23,4 @@
 ## update storage sdk to latest (#188)
 ## adding appservice-rest (#183)
 ## Add CodeQL workflow
+## ~/m2/settings.xml
