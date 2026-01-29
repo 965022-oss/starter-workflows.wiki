@@ -26,3 +26,4 @@
 ## Add CodeQL workflow
 ## ~/m2/settings.xml
 ## APIsec.properties.jsom
+## Anchore.properties.json
